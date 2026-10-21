@@ -1,5 +1,5 @@
 [build-system]
-requires = ["uv-build~=0.13.0"]
+requires = ["uv-build~=0.13.4"]
 build-backend = "uv_build"
 
 [project]
@@ -26,10 +26,7 @@ classifiers = [
     "Topic :: Internet",
     "Typing :: Typed",
 ]
-dependencies = [
-    "discord.py>=2.7",
-    "python-dotenv>=1.2",
-]
+dependencies = ["discord.py>=2.7", "python-dotenv>=1.2"]
 
 [dependency-groups]
 dev = ["jishaku>=2.7"]
